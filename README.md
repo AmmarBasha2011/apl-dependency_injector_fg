@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dependency_injector_fg للغة APL
 
 مكتبة dependency_injector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dependency_injector`.
